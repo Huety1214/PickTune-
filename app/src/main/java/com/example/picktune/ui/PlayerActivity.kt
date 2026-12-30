@@ -172,7 +172,7 @@ class PlayerActivity : MusicActivity() {
     }
 
     private fun showSleepDialog() {
-        val minutes = intArrayOf(1, 5, 15, 30, 60, 0)
+        val minutes = intArrayOf(1, 5, 15, 30,45, 60, 0)
         val labels = minutes.map { if (it == 0) "關閉定時" else "$it 分鐘" }.toTypedArray()
         MaterialAlertDialogBuilder(this)
             .setTitle("睡眠定時")
