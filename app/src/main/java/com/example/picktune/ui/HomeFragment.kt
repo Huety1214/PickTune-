@@ -27,7 +27,8 @@ class HomeFragment : Fragment(R.layout.fragment_home), Refreshable {
         "運動" to "workout",
         "放鬆" to "acoustic chill",
         "派對" to "dance party",
-        "爵士" to "jazz"
+        "爵士" to "jazz",
+        "搖滾" to "rock"
     )
     private var call: Call? = null
     private lateinit var adapter: TrackAdapter
