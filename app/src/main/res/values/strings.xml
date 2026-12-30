@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PickTune 拾音</string>
+    <string name="tab_home">首頁</string>
+    <string name="tab_search">搜尋</string>
+    <string name="tab_quiz">猜歌</string>
+    <string name="tab_library">媒體庫</string>
+</resources>

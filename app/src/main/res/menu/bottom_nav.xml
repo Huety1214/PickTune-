@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navHome"
+        android:icon="@drawable/ic_home"
+        android:title="@string/tab_home" />
+    <item
+        android:id="@+id/navSearch"
+        android:icon="@drawable/ic_search"
+        android:title="@string/tab_search" />
+    <item
+        android:id="@+id/navQuiz"
+        android:icon="@drawable/ic_quiz"
+        android:title="@string/tab_quiz" />
+    <item
+        android:id="@+id/navLibrary"
+        android:icon="@drawable/ic_library"
+        android:title="@string/tab_library" />
+</menu>
