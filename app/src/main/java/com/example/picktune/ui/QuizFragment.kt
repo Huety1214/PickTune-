@@ -26,7 +26,8 @@ import okhttp3.Call
  */
 class QuizFragment : Fragment(R.layout.fragment_quiz) {
     private val themes = listOf(
-        "華語流行" to "華語流行", "K-POP" to "kpop", "日系" to "jpop", "西洋流行" to "pop hits"
+        "華語流行" to "華語流行", "K-POP" to "kpop", "日系" to "jpop", "西洋流行" to "pop hits",
+        "搖滾" to "rock"
     )
     private var call: Call? = null
     private var quizPlayer: ExoPlayer? = null
